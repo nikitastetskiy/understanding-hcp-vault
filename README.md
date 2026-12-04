@@ -5,6 +5,8 @@
 3. [Centralized SAML identity with namespace-local authorization](./104-centralized-saml-namespace-authorization/)
 4. [Vault audit logging and observability with Elastic](./105-vault-elastic-observability/)
 5. [From client count to usage-based billing metrics in Vault 2.x](./106-vault-consumption-billing-metrics/)
+6. [How JWT auth creates Vault clients](./107-jwt-client-counting/)
+7. [JWT auth and one identity per workload](./108-jwt-auth-workload-identity/)
 
 ---
 
